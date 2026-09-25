@@ -1,11 +1,11 @@
 <!-- LTeX: language=nl -->
 # DIS1 - Digitale Systemen 1
 
-Deze repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt om studiemateriaal voor de cursus "DIS1 - Digitale Systemen" te verspreiden.
+Deze repository was bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en werd gebruikt om studiemateriaal voor de *niet meer bestaande* cursus "DIS10 - Digitale Systemen" te verspreiden.
 
-De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://github.com/HR-ELEKTRO/dis1/issues) aan.
+De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://github.com/Harry-Broeders/dis10/issues) aan.
 
-**Let op! Documenten kunnen lopende de cursus nog aangepast worden.**
+**Deze cursus wordt niet meer aangeboden en is voor het laatst in het studiejaar 2025-2026 gegeven en is vervangen door [DIS1](https://github.com/HR-ELEKTRO/dis1/wiki)**
 
 ## Cursushandleiding
 
@@ -70,7 +70,7 @@ In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van li
 - [Antwoorden boek Digitale signaalbewerking in het Zweeds.](http://www.cse.chalmers.se/~svenk/dig_sign/exempel/lf_facit.pdf)
 - Eenvoudige uitleg van de formule van Euler: [e tot de pi i voor dummies](https://www.youtube.com/watch?v=-dhHrg-KbJ0).
 - [MATLAB Primer](https://nl.mathworks.com/help/pdf_doc/matlab/learn_matlab.pdf)
-- Een eenvoudig MATLAB-script om het effect van polen en nulpunten in het Z-vlak op de frequentieresponsie te bekijken: [zpgui.m](https://github.com/HR-ELEKTRO/dis1/blob/master/Oefenopgaven_en_Huiswerk/progs/zpgui.m) en [plot_z_surface.m](https://github.com/HR-ELEKTRO/dis1/blob/master/Oefenopgaven_en_Huiswerk/progs/plot_z_surface.m).
+- Een eenvoudig MATLAB-script om het effect van polen en nulpunten in het Z-vlak op de frequentieresponsie te bekijken: [zpgui.m](https://github.com/Harry-Broeders/dis1/blob/master/Oefenopgaven_en_Huiswerk/progs/zpgui.m) en [plot_z_surface.m](https://github.com/Harry-Broeders/dis1/blob/master/Oefenopgaven_en_Huiswerk/progs/plot_z_surface.m).
 - Een uitgebreid programma om digitale filters te ontwerpen: [http://www.micromodeler.com/dsp/](http://www.micromodeler.com/dsp/).
 
 ## Kwartaal 4
